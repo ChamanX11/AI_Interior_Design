@@ -1,0 +1,14 @@
+{
+    "pipeline_name": "interior",
+    "algorithm": "KMeans",
+    "n_clusters": 4,
+    "training_records": 1000,
+    "feature_count": 257,
+    "inertia": 4005.412425778983,
+    "random_state": 42,
+    "training_status": "completed",
+    "trained_at": "2026-12-19T13:18:26.888301+00:00",
+    "version": "version_20261219_131826_889130",
+    "saved_at": "2026-12-19T13:18:26.897410+00:00",
+    "bundle_file": "model_bundle.joblib"
+}

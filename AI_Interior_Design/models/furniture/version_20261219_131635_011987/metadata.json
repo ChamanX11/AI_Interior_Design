@@ -1,0 +1,14 @@
+{
+    "pipeline_name": "furniture",
+    "algorithm": "KMeans",
+    "n_clusters": 6,
+    "training_records": 3694,
+    "feature_count": 1528,
+    "inertia": 20668.562546314894,
+    "random_state": 42,
+    "training_status": "completed",
+    "trained_at": "2026-12-19T13:16:35.011018+00:00",
+    "version": "version_20261219_131635_011987",
+    "saved_at": "2026-12-19T13:16:35.039901+00:00",
+    "bundle_file": "model_bundle.joblib"
+}
